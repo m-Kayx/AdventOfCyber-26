@@ -1,0 +1,32 @@
+DAY 19: Battle Plan
+
+TASK 1:
+GRID-TRAIN-01
+stop condition
+no
+
+TASK 2:
+define the goal
+evidence
+gather information
+
+TASK 3:
+reconnaissance
+test-grid-operator
+10.10.24.19
+
+TASK 4:
+heartbeat
+restore the heartbeat
+stop condition
+
+TASK 5:
+evidence
+limitation
+out of scope
+THM{SC0PE_1S_THE_L1NE}
+
+RECOMMANDED ROOMS:
+/pentestingfundamentals
+/offensivesecurityintro
+/unifiedkillchain
